@@ -1,0 +1,7 @@
+[package]
+name = "pubg_software_2026"
+version = "0.5.9"
+edition = "2021"
+
+[dependencies]
+# rh5f-2de7
